@@ -38,7 +38,7 @@ class UrlAutoConverterTwigExtension extends \Twig\Extension\AbstractExtension
 
     // @codeCoverageIgnoreEnd
 
-    public function getFilters()
+    public function getFilters(): array
     {
         return array(
             new \Twig\TwigFilter(
