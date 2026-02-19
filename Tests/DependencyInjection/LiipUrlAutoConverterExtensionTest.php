@@ -5,7 +5,7 @@ namespace Liip\UrlAutoConverterBundle\Tests\DependencyInjection;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Liip\UrlAutoConverterBundle\DependencyInjection\LiipUrlAutoConverterExtension;
 
-class LiipUrlAutoConverterExtensionTest extends \PHPUnit_Framework_TestCase
+class LiipUrlAutoConverterExtensionTest extends \PHPUnit\Framework\TestCase
 {
     private $configuration;
 
@@ -53,7 +53,7 @@ class LiipUrlAutoConverterExtensionTest extends \PHPUnit_Framework_TestCase
         $this->assertFalse(($this->configuration->hasDefinition($id) ?: $this->configuration->hasAlias($id)));
     }
 
-    protected function tearDown()
+    protected function tearDown(): void
     {
         unset($this->configuration);
     }

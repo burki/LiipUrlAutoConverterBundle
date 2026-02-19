@@ -4,7 +4,7 @@ namespace Liip\UrlAutoConverterBundle\Tests\Functional\Twig;
 
 use Liip\UrlAutoConverterBundle\Extension\UrlAutoConverterTwigExtension;
 
-class UrlAutoConverterTest extends \PHPUnit_Framework_TestCase
+class UrlAutoConverterTest extends \PHPUnit\Framework\TestCase
 {
     public function testEscapedHtml()
     {

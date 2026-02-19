@@ -4,7 +4,7 @@ namespace Liip\UrlAutoConverterBundle\Tests\Extension;
 
 use Liip\UrlAutoConverterBundle\Extension\UrlAutoConverterTwigExtension;
 
-class UrlAutoConverterTwigExtensionTest extends \PHPUnit_Framework_TestCase
+class UrlAutoConverterTwigExtensionTest extends \PHPUnit\Framework\TestCase
 {
     public function testGetFilters()
     {
@@ -149,10 +149,5 @@ class UrlAutoConverterTwigExtensionTest extends \PHPUnit_Framework_TestCase
         $classInstance = new UrlAutoConverterTwigExtension();
 
         $this->assertEquals($a, $classInstance->autoconverturls($b));
-    }
-
-    private function assertIsArray($test)
-    {
-        $this->assertTrue(is_array($test));
     }
 }
